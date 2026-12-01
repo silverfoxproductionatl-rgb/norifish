@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NoriFish – Omakase Sushi in Sandy Springs &amp; Buckhead, Atlanta</title>
+<meta name="description" content="NoriFish marries the tradition of omakase style sushi and tapas style dining with modern flavors. Fish flown in from Toyosu Fish Market, Japan. Sandy Springs, Buckhead and the NoriFish Roll Bar at Ponce City Market.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="NoriFish – Omakase Sushi in Atlanta">
+<meta property="og:description" content="Omakase style sushi and tapas style dining with modern flavors. Fish flown in from Toyosu Fish Market, Japan.">
+<meta property="og:image" content="img/hero-2.webp">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Restaurant","name":"NoriFish Sandy Springs","servesCuisine":["Japanese","Sushi","Omakase"],"telephone":"+1-470-713-5846","email":"Info@norifishsushi.com","url":"https://norifishsushi.com/","acceptsReservations":"https://resy.com/cities/sandy-springs-ga/venues/norifish","address":{"@type":"PostalAddress","streetAddress":"1115 Springwood Connector #2000","addressLocality":"Sandy Springs","addressRegion":"GA","postalCode":"30328","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:00","closes":"22:00"}]},
+{"@type":"Restaurant","name":"NoriFish Buckhead","servesCuisine":["Japanese","Sushi","Izakaya"],"telephone":"+1-404-963-7865","acceptsReservations":"https://resy.com/cities/atlanta-ga/venues/norifish-sushi-and-izakaya","address":{"@type":"PostalAddress","streetAddress":"2277 Peachtree St NE Ste A","addressLocality":"Atlanta","addressRegion":"GA","postalCode":"30309","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:00","closes":"22:00"}]},
+{"@type":"Restaurant","name":"NoriFish Roll Bar","servesCuisine":["Japanese","Sushi"],"email":"Info@norifishsushi.com","address":{"@type":"PostalAddress","streetAddress":"675 Ponce De Leon Ave NE N151","addressLocality":"Atlanta","addressRegion":"GA","postalCode":"30308","addressCountry":"US"}}
+]}
+</script>
+<style>
+/* VOICE: hushed, precise, after-dark – a counter seat in front of the chef
+   IDEA: each course, menu and location is a lacquer tile you lift toward you
+   PICTURE: the restaurant's own film loop and dark food photography
+   COLOUR and TYPE: sumi black, soft white, one NoriFish red from the logo; Inter
+   LAYOUT: compact fixed bar, short film hero, cards straight away */
+:root{color-scheme:dark;--bg:#0a0a0b;--card:#161618;--card2:#1d1d20;--ink:#f5f5f7;--mute:#a1a1a6;--line:#2c2c2f;--red:#e3262d;--red2:#c71d24;--hh:60px;--r:18px;--gap:clamp(12px,2vw,24px);--pad:max(20px,4vw);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hh) + env(safe-area-inset-top) + 12px);scrollbar-gutter:stable;-webkit-text-size-adjust:100%;background:var(--bg)}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Helvetica Neue",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(var(--pad),env(safe-area-inset-left)) max(var(--pad),env(safe-area-inset-right))}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:700}
+.kick{font-size:13px;color:var(--red);margin:0 0 6px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.lead{color:var(--mute);max-width:60ch;margin:10px 0 0}
+
+/* header – always fixed, never hides */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,10,11,.78);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(255,255,255,.07);padding-top:env(safe-area-inset-top)}
+.hdr .bar{height:60px;display:flex;align-items:center;gap:20px}
+.logo{display:block;flex:none;line-height:0}.logo img{height:34px;width:auto}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;opacity:.78;transition:opacity .2s}.nav a:hover{opacity:1}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:9px 18px;border-radius:999px;white-space:nowrap;border:0;transition:background .2s,transform .2s var(--ease)}
+.cta:hover{background:var(--red2)}.cta:active{transform:scale(.96)}
+.cta svg{width:16px;height:16px}
+.burger{display:none;margin-left:2px;width:44px;height:44px;border:0;background:none;border-radius:12px;place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s var(--ease),opacity .2s;margin:4px 0}
+.hdr.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}.hdr.open .burger span:nth-child(2){opacity:0}.hdr.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.drop{display:none}
+@media(max-width:900px){
+ .nav{display:none}.burger{display:grid}.hdr .cta{margin-left:auto;padding:9px 16px}
+ .drop{display:block;overflow:hidden;max-height:0;transition:max-height .35s var(--ease)}
+ .hdr.open .drop{max-height:420px}
+ .drop a{display:block;padding:14px max(var(--pad),env(safe-area-inset-left));text-decoration:none;font-weight:500;border-top:1px solid var(--line)}
+ .logo img{height:30px}
+}
+main{padding-top:calc(var(--hh) + env(safe-area-inset-top))}
+.view{animation:viewIn .5s var(--ease)}
+@keyframes viewIn{from{opacity:0;transform:translateY(10px)}}
+
+/* hero */
+.hero{padding-top:clamp(12px,2vw,24px)}
+.stage{position:relative;height:clamp(360px,64vh,620px);border-radius:var(--r);overflow:hidden;background:#000;color:#fff;isolation:isolate}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage video{opacity:0;transition:opacity 1.2s ease}.stage video.on{opacity:1}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 25%,rgba(0,0,0,.78));z-index:1}
+.stage .txt{position:absolute;z-index:2;left:clamp(20px,4vw,48px);right:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,44px)}
+.stage h1{font-size:clamp(36px,6vw,72px);font-weight:700}
+.stage p{margin:10px 0 18px;max-width:50ch;opacity:.9;font-size:clamp(15px,1.6vw,18px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.ghost{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-weight:600;font-size:14px;transition:background .2s;background:none}
+.ghost:hover{background:rgba(255,255,255,.14)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:var(--gap)}
+.fact{background:var(--card);border-radius:14px;padding:14px 18px;font-size:14px;color:var(--mute);text-decoration:none;transition:background .2s}
+.fact b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+a.fact:hover{background:var(--card2)}
+@media(max-width:600px){.stage{height:min(60svh,480px)}.facts{gap:8px}.fact{padding:10px 12px;font-size:12px;line-height:1.4}.fact b{font-size:13px}}
+
+/* sections */
+.sec{padding-top:clamp(48px,6vw,88px)}
+.sec .head{margin-bottom:clamp(18px,2.4vw,28px)}
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{position:relative;background:var(--card);border-radius:var(--r);overflow:hidden;cursor:pointer;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 10px 30px rgba(0,0,0,.35);transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .3s;text-align:left;border:0;padding:0;width:100%;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#222}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card .cb{padding:16px 20px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.tag{font-size:12px;color:var(--red);font-weight:600;letter-spacing:.02em}
+.card h3{font-size:20px;font-weight:600}
+.card .sum{font-size:14px;color:var(--mute);margin:2px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .price{margin-top:auto;padding-top:8px;font-weight:600;font-variant-numeric:tabular-nums}
+.more{display:none}
+@media(hover:hover){.card:hover{transform:translateY(-4px);background:var(--card2);box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 22px 48px rgba(0,0,0,.5)}.card:hover .ph img{transform:scale(1.04)}}
+.card.ghosted{opacity:0}
+@media(max-width:600px){.grid{gap:10px}.card .cb{padding:10px 12px 14px}.card h3{font-size:15px}.tag{font-size:11px}.card .sum{font-size:12.5px;line-height:1.45}.card .price{font-size:14px}}
+
+/* omakase – three wide tiles */
+.oma{grid-template-columns:repeat(3,minmax(0,1fr))}
+.oma .ph{aspect-ratio:1/1}
+@media(max-width:980px){.oma{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.oma .ph{aspect-ratio:4/5}.oma .sum{display:none}}
+
+/* small tiles (3 across on phones) */
+.mini{display:grid;gap:var(--gap);grid-template-columns:repeat(6,minmax(0,1fr))}
+.mini .card{padding:18px 16px;align-items:flex-start;gap:8px;min-height:140px}
+.mini .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(227,38,45,.14);color:var(--red)}
+.mini .ic svg{width:18px;height:18px}
+.mini h3{font-size:15px}.mini .sum{font-size:13px}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.trio .card{min-height:170px;padding:22px 22px}.trio h3{font-size:20px}.trio .sum{-webkit-line-clamp:3;font-size:14px}
+.press{grid-template-columns:repeat(3,minmax(0,1fr))}.press .card{min-height:150px}.press h3{font-size:16px;line-height:1.3;font-weight:500;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.press .tag{color:var(--mute);font-weight:600}
+@media(max-width:980px){.mini{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.mini{gap:8px}.mini .card,.trio .card,.press .card{padding:12px 10px;min-height:118px;gap:6px;border-radius:14px}.mini h3,.trio h3{font-size:13px}.press h3{font-size:12px;-webkit-line-clamp:4}.mini .sum,.trio .sum{font-size:11.5px;line-height:1.4}.mini .ic{width:28px;height:28px}.press .tag{font-size:10.5px}}
+
+/* gallery – square tiles, 3 across on phones */
+.gal{display:grid;gap:var(--gap);grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal .card .ph{aspect-ratio:1/1}
+.gal .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75));font-size:14px;font-weight:600;color:#fff}
+@media(max-width:600px){.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.gal .card{border-radius:12px}.gal .cap{font-size:11px;padding:18px 8px 7px;line-height:1.3}}
+
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(20px,4vw,56px);align-items:center}
+.about p{font-size:clamp(17px,1.8vw,21px);line-height:1.55;margin:14px 0 0}
+.about .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;background:#222}.about .ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.about{grid-template-columns:1fr}.about .ph{order:-1}}
+
+.band{margin-top:clamp(48px,6vw,88px);background:linear-gradient(120deg,#1a0b0c,#0a0a0b 60%);border-top:1px solid var(--line)}
+.band .wrap{padding-block:clamp(32px,5vw,56px);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.band h2{font-size:clamp(24px,3vw,36px)}.band p{margin:6px 0 0;color:var(--mute)}
+footer{background:#000;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{padding-block:32px calc(32px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+footer b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}
+footer a{text-decoration:none;display:block;padding:2px 0}footer a:hover{color:var(--ink)}
+footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer .copy a{display:inline}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr}}
+
+/* full menu page */
+.crumbs{display:flex;align-items:center;gap:8px;font-size:14px;padding-top:clamp(16px,2.4vw,28px);color:var(--mute)}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:var(--ink)}
+.ptitle{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center;margin-top:14px}
+.ptitle h1{font-size:clamp(34px,5vw,56px)}
+.ptitle .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#222}.ptitle .ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.ptitle{grid-template-columns:1fr}.ptitle .ph{order:-1}}
+.seg{position:sticky;top:calc(var(--hh) + env(safe-area-inset-top));z-index:10;margin:clamp(24px,3vw,36px) calc(-1 * var(--pad)) 0;padding:10px var(--pad);background:rgba(10,10,11,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+.seg button.on{background:var(--ink);color:#000;border-color:var(--ink)}
+.msec{scroll-margin-top:calc(var(--hh) + env(safe-area-inset-top) + 70px);padding-top:clamp(28px,4vw,44px)}
+.msec>h2{font-size:clamp(24px,3vw,32px)}
+.msec h3.sub{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin:28px 0 0}
+.hl{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.hl li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.hl small{display:block;color:var(--mute);font-size:13.5px;line-height:1.45;margin-top:2px}
+.hl li>span:first-child{flex:1}
+.hl .pr{flex:none;font-variant-numeric:tabular-nums;font-weight:600;font-size:15px;text-align:right}
+@media(max-width:700px){.hl{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+.pdfs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+/* modal */
+.ov{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:max(16px,calc(env(safe-area-inset-top) + 12px)) 16px max(16px,env(safe-area-inset-bottom))}
+.ov.show{display:flex}
+.bd{position:absolute;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;transition:opacity .4s ease}
+.ov.in .bd{opacity:1}
+.box{position:relative;width:min(720px,100%);max-height:100%;display:flex;justify-content:center}
+.box.small{width:min(460px,100%)}.box.sq{width:min(560px,100%)}
+.sheet{position:relative;width:100%;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom));background:#1c1c1e;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 90px rgba(0,0,0,.6);transform-origin:top left;will-change:transform}
+.sheet .ph{position:relative;aspect-ratio:16/9;flex:none;background:#222;touch-action:none;max-height:58vh}
+.box.sq .sheet .ph{aspect-ratio:1/1}
+.sheet .ph img{width:100%;height:100%;object-fit:cover}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;z-index:3;transition:background .2s,transform .2s var(--ease)}
+.x::before{content:"";position:absolute;inset:-4px}
+.x:hover{background:rgba(0,0,0,.75)}.x:active{transform:scale(.92)}
+.x svg{width:16px;height:16px}
+.sheet.nophoto .x{background:#2c2c2e}
+.slot{display:flex;flex-direction:column;min-height:0;max-height:100%;flex:1;position:relative}
+.sbody{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:22px 26px 26px;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.sheet.nophoto .sbody{padding-top:24px;padding-right:64px}
+.sbody h3{font-size:clamp(22px,3vw,30px);font-weight:700}
+.sbody .tag{display:block;margin-bottom:4px}
+.sbody p{color:var(--mute);margin:8px 0 0}
+.sbody .big{font-size:26px;font-weight:700;color:var(--ink);margin-top:6px}
+.sbody .hl{margin-top:14px;grid-template-columns:1fr}
+.sbody .hl li{padding:11px 0}
+.sbody .loc+.loc{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.sbody .loc h4{margin:0;font-size:17px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn2{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:#2c2c2e;text-decoration:none;font-weight:600;font-size:14px;border:0;transition:background .2s}
+.btn2:hover{background:#3a3a3c}
+.grab{display:none;width:40px;height:5px;border-radius:3px;background:rgba(255,255,255,.85);position:absolute;top:8px;left:50%;margin-left:-20px;z-index:3;box-shadow:0 0 6px rgba(0,0,0,.4)}
+.sheet.nophoto .grab{background:#48484a;box-shadow:none}
+.arw{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;z-index:2;box-shadow:0 4px 18px rgba(0,0,0,.4);transition:transform .2s var(--ease),opacity .3s}
+.arw:hover{transform:scale(1.06)}.arw svg{width:18px;height:18px}
+.arw[disabled]{opacity:.25;cursor:default}.arw[hidden]{display:none}
+.cnt{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2;color:#fff;font-size:13px;font-variant-numeric:tabular-nums;opacity:.75}
+@media(max-width:760px){.arw{display:none}.grab{display:block}.sbody{padding:18px 18px 22px}.sheet{border-radius:20px}.cnt{display:none}}
+@media(min-width:761px){.ov{padding-inline:84px}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.seen{opacity:1;transform:none}
+
+/* device preview */
+#pv{display:none;position:fixed;inset:0;z-index:200;background:#1c1c1e;flex-direction:column;align-items:center}
+#pv.show{display:flex}
+#pv .pbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:12px;color:#fff;font-size:13px}
+#pv .pbar button{border:0;background:#333;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px}
+#pv .pbar button.on{background:#fff;color:#111}
+#pv .dev{flex:1;width:100%;display:grid;place-items:start center;overflow:auto;padding:0 12px 16px}
+#pv iframe{border:0;background:#000;border-radius:18px;height:min(860px,calc(100vh - 80px));transition:width .5s var(--ease);box-shadow:0 0 0 10px #000,0 0 0 11px #444}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="NoriFish – home"><img src="img/logo.png" alt="NoriFish" width="1112" height="751" style="aspect-ratio:1112/751"></a>
+  <nav class="nav" aria-label="Main"><a href="#omakase">Omakase</a><a href="#menu">Menu</a><a href="#locations">Locations</a><a href="#press">Press</a><a href="#gift">Gift Cards</a></nav>
+  <button class="cta" id="rsv" aria-haspopup="dialog">Reserve</button>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drop"><div><span></span><span></span><span></span></div></button>
+ </div>
+ <div class="drop" id="drop"><a href="#omakase">Omakase</a><a href="#menu">Menu</a><a href="#menu-drinks">Drinks</a><a href="#locations">Locations</a><a href="#press">Press</a><a href="#gift">Gift Cards</a><a href="tel:4707135846">Call Sandy Springs · 470-713-5846</a></div>
+</header>
+
+<main id="main"></main>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Details">
+ <div class="bd" id="bd"></div>
+ <div class="box" id="box"><button class="arw" id="prev" style="left:-68px" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></button>
+ <div class="sheet" id="sheet"><div class="slot" id="slot"></div></div>
+ <button class="arw" id="next" style="right:-68px" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg></button></div>
+ <div class="cnt" id="cnt"></div>
+</div>
+
+<div id="pv" aria-label="Device preview">
+ <div class="pbar"><b style="margin-right:6px">Device preview</b><button data-w="1280" class="on">PC 1280</button><button data-w="820">Tablet 820</button><button data-w="390">Phone 390</button><button id="pvx">✕ Close</button></div>
+ <div class="dev"><iframe id="pvf" name="pvframe" title="Site preview" style="width:1280px"></iframe></div>
+</div>
+
+<script>
+{
+/* ---------- content (from norifishsushi.com and its PDF menus) ---------- */
+const SS_TEL='470-713-5846',SS_TELH='tel:4707135846',BH_TEL='404-963-7865',BH_TELH='tel:4049637865';
+const MAIL='Info@norifishsushi.com';
+const RESY_SS='https://resy.com/cities/sandy-springs-ga/venues/norifish',RESY_BH='https://resy.com/cities/atlanta-ga/venues/norifish-sushi-and-izakaya';
+const GIFT_SS='https://www.toasttab.com/norifish-sushi-sandy-springs-1115-springwood-connector-2000/giftcards',GIFT_BH='https://order.toasttab.com/egiftcards/prefecture-steakhouse-atlanta-2277-peachtree-rd-suite-a';
+const PARTY='https://tmt.spotapps.co/private-parties?spot_id=99337',JOBS='https://tmt.spotapps.co/job-listings?spot_id=99337',IG='https://www.instagram.com/norifish_sushi';
+const PDF_SS='https://static.spotapps.co/web/norifishsushi--com/custom/sandy_springs.pdf',PDF_BH='https://static.spotapps.co/web/norifishsushi--com/custom/buckhead.pdf';
+const ACCESS='https://norifishsushi.com/accessibility-page-01';
+const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const RAW='Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk for foodborne illness, especially if you have a medical condition.';
+/* remote originals – used automatically if a local copy in img/ is missing */
+const SRC={'logo.png':'https://static.spotapps.co/web/norifishsushi--com/custom/logo.png','hero-1.webp':'https://static.spotapps.co/spots/71/47cbd2214c4480be6612e2a871635d/:original','hero-2.webp':'https://static.spotapps.co/spots/1a/e3e218419d41c6883515f5d13a9453/:original','video.mp4':'https://static.spotapps.co/website_videos/NoriFish_Vimeo720p30.m4v'};
+const GS={interior:'92/2fa3ee00b9456b89aea6226ad63355',closeup:'1d/5209a8d06748b18c1b2756f2ad99d1',nigiri:'b0/72c8c2ef8743c1a6db3513b7aa2ce4',sign:'60/a27c2f2b994906a2176807d08a9a13',sushi:'1f/0ae386966141c4a899cdd31b5f3df2',bar:'f8/5d9ce3eb8f4f8882b2fe3929e6fea4',quail:'f6/51f7c7619f4905b1c5903f4fe015c1',belly:'00/cc04ab123f40129457f7c540fb4d71',ceviche:'22/640f1742094cb480eb0f1a342932dc',duo:'bd/82d5c4598940ef809aaf9ccc90b187',chutoro:'da/64dac87c784af9bd6d8d7ad83e55e3',variety:'29/ec9387d7c347eeba81e5331f8ea194',omakase:'ac/81508d3d5444b9a874c9441acf305b',oysters:'85/9a7c32aef1497da54cbc83ab9e07ce'};
+for(const k in GS)SRC['g-'+k+'.webp']=`https://static.spotapps.co/spots/${GS[k]}/full`;
+addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&!t.dataset.fb){const f=(t.getAttribute('src')||'').replace('img/','');if(SRC[f]){t.dataset.fb=1;t.src=SRC[f]}}},true);
+const im=k=>`img/g-${k}.webp`;
+
+const NIGIRI=[['Hirame','Green chili relish, garlic, lime','15'],['Madai','Lemon, yuzu salt, ginger','14'],['Buri','Yuzu ponzu, orange','14'],['Kinmedai','Golden eye snapper, lime, yuzu kosho','16'],['Kanpachi','Young yellowtail, nikiri, nori dust, chives','14'],['Sake','Umami aioli, ponzu, garlic chip','14'],['King Salmon','Ponzu, shallot oil, shallot, cilantro','22'],['Hotate','Ume butter, black sesame','17'],['Akami','Nikiri, sesame, lemon aioli','15'],['Chu-Toro','Nikiri, lemon aioli, garlic salt, tomato','19'],['O Toro','Nikiri, truffle salt, caviar','24'],['Uni','Nikiri, nori','MP'],['Amaebi','Sweet shrimp, lime, yuzu salt','19'],['A5 Wagyu Aburi','Nikiri, cured egg, truffle pâté, ginger','MP'],['Harami','Limited quantities','MP'],['Seasonal Fish','','MP']];
+const SS_SPEC=[["Chef's Selection Nigiri",'6 pieces chef-selected nigiri, signature seasoning','45'],['NoriFish Chu-Toro Toast','Nikiri, truffle aioli, sunny side up quail egg, pecorino','26'],['King Salmon Ceviche','Yuzu, aji amarillo, blood orange, serrano, cilantro, toasted quinoa','26'],['Crab Oshizushi','Avocado purée, nikiri, garlic salt, rice pearls','29']];
+const SS_SIG=[['Lobster Dynamite','Lobster tail, umami aioli, nikiri, toast','32'],['Spicy Salmon Crisps','Spicy salmon, avocado cream, cilantro, black sesame','15'],['Belly Rice','Ponzu, yuzu chojang, cucumber, greens, quail egg yolk, nori dust, rice pearls','19'],['Lobster Meshi','Nikiri, chive, nori dust, rice pearls','28'],['Hotate Uni with Yuzu Miso','Scallop, sea urchin, yuzu miso, tomato, chive','36'],['Sashimi Moriawase','14 pc assorted fish','60'],['Tartare with Caviar','Whitefish tartare, sturgeon caviar, blood orange miso vinaigrette','19']];
+const BH_COLD=[['Yuzu Ponzu Oysters','','MP'],['Buri Serrano','','19'],['Kanpachi Carpaccio','','18'],['Yuzu Apple Salad','','12']];
+const BH_HOT=[['Lobster Dynamite','','32'],['A5 Wagyu Crispy Tacos','','24'],['Red Shrimp Tempura','','18'],['Ebi Hotate Wonton','','16'],['Buri Kama','','16']];
+const BH_ROLL=[['Chili Hamachi','','19'],['Ebi Maguro','','19'],['Seared Scallop','','22'],['Sake Bonito','','26'],['Aka Ebi Wagyu','','38'],['Spicy Toro','','28'],['Crab Oshizushi','','29']];
+const BH_SIG=[["Chef's Selection Nigiri",'6 pieces · optional sake pairing','45'],['NoriFish Chu-Toro','','26'],['King Salmon Ceviche','','26'],['Spicy Crispy Rice','Salmon or tuna','17']];
+const BH_GRILL=[['Yuzu Kosho Butter Chicken','','17'],['Truffle Wagyu Sliders','','29'],['Miso Pork Belly Wraps','','16'],['Broccolini with Kuro Ponzu','','16'],['Lobster Rice','','26']];
+const DRINKS={Sake:['Hakutsuru Junmai Ginjo','Dassai 39 Junmai Daiginjo','Miyoshita Sacred Mist Nigori','Homare Strawberry Nigori','Homare Yuzu'],Beer:['Koshihikari Echigo Lager','Kyoto White Yuzu Pale Ale','Kyoto Yamadanishiki Blonde Ale','Hitachino Anbai Sour Ale'],'Signature Cocktails':['NoriFish Mule','Lychee Martini','Cucumber Mint Yuzu Spritz','Rum Cassis Daiquiri','Gin Passionfruit Sour'],Wine:['Trimbach, Alsace France – Riesling 2019','Cade, Napa Valley – Sauvignon Blanc 2020','Jordan, Russian River Valley – Chardonnay 2019','Ken Wright, Willamette Valley – Pinot Noir 2020','Domaine du Vieux Lazaret, Rhône France – Châteauneuf-du-Pape 2019','Hanatoro, Walla Walla Valley – Cabernet Sauvignon 2018','Moët & Chandon Brut – Champagne, France','Ch. de Berne Inspiration – Provence, France, Rosé']};
+
+const OMA=[
+{en:'Katayaburi',tag:'Premium',price:'170',img:'variety',alt:'A variety of NoriFish sushi',sum:'A fully composed chef’s tasting showcasing our most refined and indulgent selections.',desc:'A fully composed Chef’s tasting showcasing our most refined and indulgent selections, featuring luxury ingredients and extended courses.',note:'Katayaburi: breaking from tradition; a bold, unconventional expression of sushi focused on flavor.',where:'Sandy Springs & Buckhead'},
+{en:'Omakase',tag:'Standard',price:'115',img:'omakase',alt:'Omakase Standard at NoriFish',sum:'A curated progression of seasonal nigiri and composed dishes.',desc:'A curated progression of seasonal nigiri and composed dishes, highlighting NoriFish’s signature flavor-driven approach.',note:'Optional sake pairing available.',where:'Sandy Springs & Buckhead'},
+{en:'Omakase Lite',tag:'Weekdays only',price:'68',img:'nigiri',alt:'Nigiri being finished by the chef',sum:'Available on weekdays at our Buckhead location.',desc:'Available on weekdays only at NoriFish Buckhead.',note:'Optional sake pairing available.',where:'Buckhead',bh:1}];
+
+const MENU=[
+{id:'nigiri',en:'Nigiri',tag:'Sandy Springs & Buckhead',img:'closeup',alt:'Sushi close-up',sum:'Toyosu fish, each piece finished with its own seasoning.',it:NIGIRI,sec:'menu-ss',raw:1},
+{id:'ss-specialties',en:'Specialties',tag:'Sandy Springs',img:'chutoro',alt:'Chu-toro and quail egg toast',sum:'Chef’s selection nigiri, chu-toro toast, ceviche and crab oshizushi.',it:SS_SPEC,sec:'menu-ss',raw:1},
+{id:'ss-signatures',en:'Signatures',tag:'Sandy Springs',img:'belly',alt:'Belly Rice',sum:'Lobster dynamite, belly rice, hotate uni, sashimi moriawase and more.',it:SS_SIG,sec:'menu-ss',raw:1},
+{id:'bh-cold',en:'Cold Small Plates',tag:'Buckhead · Izakaya',img:'oysters',alt:'Yuzu Ponzu Oysters',sum:'Yuzu ponzu oysters, buri serrano, kanpachi carpaccio.',it:BH_COLD,sec:'menu-bh',raw:1},
+{id:'bh-hot',en:'Hot Small Plates',tag:'Buckhead · Izakaya',img:'duo',alt:'The Duo at NoriFish',sum:'Lobster dynamite, A5 wagyu crispy tacos, red shrimp tempura.',it:BH_HOT,sec:'menu-bh'},
+{id:'bh-rolls',en:'Signature Rolls',tag:'Buckhead',img:'sushi',alt:'Sushi served at NoriFish',sum:'Chili hamachi, seared scallop, aka ebi wagyu, spicy toro.',it:BH_ROLL,sec:'menu-bh',raw:1},
+{id:'bh-signatures',en:'NoriFish Signatures',tag:'Buckhead',img:'ceviche',alt:'King salmon ceviche',sum:'Chef’s selection nigiri, chu-toro, ceviche, spicy crispy rice.',it:BH_SIG,sec:'menu-bh',raw:1},
+{id:'bh-grill',en:'Grill & Comfort',tag:'Buckhead',img:'quail',alt:'Quail egg toast',sum:'Yuzu kosho butter chicken, truffle wagyu sliders, lobster rice.',it:BH_GRILL,sec:'menu-bh'},
+{id:'drinks',en:'Drinks',tag:'Sake · Beer · Cocktails · Wine',img:'bar',alt:'The NoriFish bar',sum:'Junmai daiginjo to nigori, Japanese craft beer, signature cocktails, wine.',sec:'menu-drinks'}];
+
+const LOC=[
+{id:'sandy-springs',en:'Sandy Springs',sum:'1115 Springwood Connector #2000 · Tue–Sat 5–10 PM',addr:['1115 Springwood Connector #2000','Sandy Springs, GA 30328'],tel:SS_TEL,telh:SS_TELH,hours:[['Tuesday – Saturday','5:00 PM – 10:00 PM'],['Sunday & Monday','Closed']],resy:RESY_SS,gift:GIFT_SS,menu:PDF_SS},
+{id:'buckhead',en:'Buckhead',sum:'2277 Peachtree St NE Ste A · Tue–Sat 5–10 PM',addr:['2277 Peachtree St NE Ste A','Atlanta, GA 30309'],tel:BH_TEL,telh:BH_TELH,hours:[['Tuesday – Saturday','5:00 PM – 10:00 PM']],resy:RESY_BH,gift:GIFT_BH,menu:PDF_BH},
+{id:'roll-bar',en:'NoriFish Roll Bar',sum:'Ponce City Market · Open daily from noon',addr:['Ponce City Market','675 Ponce De Leon Ave NE N151','Atlanta, GA 30308'],hours:[['Monday – Thursday','12:00 PM – 9:00 PM'],['Friday & Saturday','12:00 PM – 9:30 PM'],['Sunday','12:00 PM – 8:00 PM']],mail:1,party:1}];
+
+const GAL=[['interior','Dining room','The NoriFish dining room'],['omakase','Omakase Standard','Omakase Standard',0],['quail','Quail Egg Toast','Quail egg toast','ss-specialties'],['nigiri','Nigiri, finished by hand','A chef seasoning nigiri','nigiri'],['belly','Belly Rice','Belly Rice','ss-signatures'],['ceviche','Ceviche','King salmon ceviche','ss-specialties'],['bar','Bar & seating','The bar and seating at NoriFish'],['oysters','Yuzu Ponzu Oysters','Yuzu ponzu oysters','bh-cold'],['chutoro','Chu-toro & Quail Egg Toast','Chu-toro and quail egg toast','ss-specialties'],['variety','Variety of sushi','A variety of sushi','nigiri'],['closeup','Sushi close-up','Sushi close-up','nigiri'],['sign','NoriFish','The NoriFish sign']].map(([k,en,alt,link])=>({k,en,alt,link}));
+
+const PRESS=[
+['Eater Atlanta',"Atlanta's Sushi Restaurant Boom Continues With an Omakase Spot in Sandy Springs",'https://atlanta.eater.com/2022/5/5/23058619/atlanta-sushi-omakase-restaurant-norifish-opens-sandy-springs-georgia','May 5, 2022'],
+['Eater Atlanta','18 Restaurants Around Atlanta for Fantastic Sushi','https://atlanta.eater.com/maps/best-sushi-atlanta'],
+['Atlanta Magazine','NoriFish hits Sandy Springs with omakase and a la carte sushi','https://www.atlantamagazine.com/dining-news/norifish-hits-sandy-springs-with-omakase-and-a-la-carte-sushi/'],
+['What Now Atlanta','Omakase-Only Restaurant NoriFish Opens in Sandy Springs','https://whatnowatlanta.com/omakase-only-restaurant-norifish-opens-in-sandy-springs/'],
+['Access Atlanta',"Discover Sandy Springs' culinary gems: 10 must-try restaurants",'https://www.accessatlanta.com/atlanta-things-to-do/discover-sandy-springs-culinary-gems-10-must-try-restaurants/23FVDTATAVDH7HRSPI7PXV6JP4/'],
+['Rough Draft Atlanta','Sushi restaurant NoriFish opens in Sandy Springs','https://roughdraftatlanta.com/2022/05/06/sushi-restaurant-norifish-opens-in-sandy-springs/','May 6, 2022'],
+['FOX 5 Atlanta','High-quality fish takes center stage at Sandy Springs omakase restaurant','https://www.fox5atlanta.com/news/high-quality-fish-takes-center-stage-at-sandy-springs-omakase-restaurant'],
+['The Atlanta Journal-Constitution','NoriFish opens for omakase in Sandy Springs','https://www.ajc.com/things-to-do/atlanta-restaurant-blog/norifish-opens-for-omakase-in-sandy-springs/7NUUIZ7SCBG4NLA3BGNSKM3KYI/'],
+['Atlanta Magazine',"The verdict on 3 new Atlanta restaurants: Oreatha's at the Point, Slabtown Public House, and NoriFish",'https://www.atlantamagazine.com/dining-news/the-verdict-on-3-new-atlanta-restaurants-oreathas-at-the-point-slabtown-public-house-and-norifish/']
+].map(([pub,en,url,date])=>({pub,en,url,date}));
+
+const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const I={clock:ic('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),pin:ic('<path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>'),tel:ic('<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>'),cal:ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>'),gift:ic('<rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/>'),party:ic('<path d="M8 21h8M12 15v6M6 3h12l-2 8a4 4 0 0 1-8 0z"/>'),cam:ic('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/>'),news:ic('<path d="M4 4h13v16H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/>')};
+
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ext=(h,t,c='btn2')=>`<a class="${c}" href="${h}" target="_blank" rel="noopener">${t} ↗</a>`;
+const list=it=>`<ul class="hl">${it.map(([n,a,p])=>`<li><span>${esc(n)}${a?`<small>${esc(a)}</small>`:''}</span><span class="pr">${esc(p)}</span></li>`).join('')}</ul>`;
+const drinkList=()=>Object.entries(DRINKS).map(([k,v])=>`<h3 class="sub">${k}</h3>${list(v.map(n=>[n,'','']))}`).join('');
+const hoursList=h=>`<ul class="hl">${h.map(([d,t])=>`<li><span>${d}</span><span class="pr">${t}</span></li>`).join('')}</ul>`;
+const xbtn=`<button class="x" data-x aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+const rsvBody=()=>`<span class="tag">Reservations</span><h3>Reserve a seat</h3><p>We recommend making a reservation ahead of time.</p>
+ <div class="loc" style="margin-top:18px"><h4>Sandy Springs</h4><p style="margin-top:2px">Tue–Sat 5–10 PM</p><div class="act" style="margin-top:10px">${ext(RESY_SS,'Reserve on Resy','cta')}<a class="btn2" href="${SS_TELH}">Call ${SS_TEL}</a></div></div>
+ <div class="loc"><h4>Buckhead</h4><p style="margin-top:2px">Tue–Sat 5–10 PM</p><div class="act" style="margin-top:10px">${ext(RESY_BH,'Reserve on Resy','cta')}<a class="btn2" href="${BH_TELH}">Call ${BH_TEL}</a></div></div>
+ <div class="loc"><h4>Private parties</h4><p style="margin-top:2px">Planning a gathering or celebration?</p><div class="act" style="margin-top:10px">${ext(PARTY,'Book a private party')}</div></div>`;
+
+const VISIT=[
+{ic:'clock',en:'Hours',sum:'Sandy Springs & Buckhead · Tue–Sat 5–10 PM',body:()=>`<span class="tag">Hours</span><h3>When we’re open</h3><div class="loc" style="margin-top:14px"><h4>Sandy Springs</h4>${hoursList(LOC[0].hours)}</div><div class="loc"><h4>Buckhead</h4>${hoursList(LOC[1].hours)}</div><div class="loc"><h4>Roll Bar · Ponce City Market</h4>${hoursList(LOC[2].hours)}</div>`},
+{ic:'cal',en:'Reserve',sum:'Book on Resy – reservations recommended',body:rsvBody},
+{ic:'tel',en:'Call us',sum:`Sandy Springs ${SS_TEL}`,body:()=>`<span class="tag">Call us</span><h3>Talk to the team</h3><div class="act">${`<a class="cta" href="${SS_TELH}">Sandy Springs · ${SS_TEL}</a><a class="cta" href="${BH_TELH}">Buckhead · ${BH_TEL}</a><a class="btn2" href="mailto:${MAIL}">${MAIL}</a>`}</div>`},
+{ic:'gift',en:'Gift cards',sum:'The perfect holiday present',body:()=>giftBody()},
+{ic:'party',en:'Private parties',sum:'Celebrations and group dining',body:()=>`<span class="tag">Private parties</span><h3>Gather at NoriFish</h3><p>Send us your party details and our team will be in touch.</p><div class="act">${ext(PARTY,'Private party inquiry','cta')}<a class="btn2" href="mailto:${MAIL}">Email us</a></div>`},
+{ic:'cam',en:'Events & news',sum:'Follow @norifish_sushi',body:()=>`<span class="tag">Events</span><h3>We are updating our events</h3><p>Please stay tuned – follow us on Instagram for the latest.</p><div class="act">${ext(IG,'@norifish_sushi on Instagram','cta')}</div>`}];
+const giftBody=()=>`<span class="tag">Gift cards</span><h3>The perfect holiday present</h3><p>Give the gift of NoriFish – available for both locations.</p><div class="act">${ext(GIFT_SS,'Sandy Springs gift cards','cta')}${ext(GIFT_BH,'Buckhead gift cards','cta')}</div>`;
+
+/* every card group: how its tile opens */
+const G={
+ omakase:{list:OMA,size:'',photo:o=>[im(o.img),o.alt],body:o=>`<span class="tag">${o.tag} · ${o.where}</span><h3>${o.en}</h3><p class="big">$${o.price}</p><p>${esc(o.desc)}</p><p class="note">${esc(o.note)}</p><div class="act">${o.bh?ext(RESY_BH,'Reserve Buckhead','cta'):ext(RESY_SS,'Reserve Sandy Springs','cta')+ext(RESY_BH,'Reserve Buckhead','cta')}<a class="btn2" href="#menu-ss">Full menu</a></div>`},
+ menu:{list:MENU,size:'',photo:m=>[im(m.img),m.alt],body:m=>`<span class="tag">${m.tag}</span><h3>${m.en}</h3><p>${esc(m.sum)}</p>${m.it?list(m.it):drinkList()}${m.raw?`<p class="note">* ${RAW}</p>`:''}<div class="act"><a class="cta" href="#${m.sec}">See full menu</a><button class="btn2" data-rsv>Reserve</button></div>`},
+ loc:{list:LOC,size:'small',photo:()=>null,body:l=>`<span class="tag">Location</span><h3>${l.en}</h3><p>${l.addr.join('<br>')}</p>${hoursList(l.hours)}<div class="act">${l.resy?ext(l.resy,'Reserve on Resy','cta'):''}${l.telh?`<a class="btn2" href="${l.telh}">Call ${l.tel}</a>`:''}${l.mail?`<a class="btn2" href="mailto:${MAIL}">Email us</a>`:''}${ext(map('NoriFish '+l.addr.join(' ')),'Directions')}${l.gift?ext(l.gift,'Gift cards'):''}${l.party?ext(PARTY,'Book a party'):''}${l.menu?ext(l.menu,'Menu (PDF)'):''}</div>`},
+ gal:{list:GAL,size:'sq',photo:g=>[im(g.k),g.alt],body:g=>{const m=g.link?MENU.find(x=>x.id===g.link):null;return `<span class="tag">From the kitchen</span><h3>${g.en}</h3>${g.link===0?`<p>Our standard omakase – $115.</p><div class="act"><a class="cta" href="#omakase">Omakase courses</a></div>`:m?`<p>Find it on our ${m.en} menu · ${m.tag}.</p><div class="act"><a class="cta" href="#${m.sec}">See the menu</a><button class="btn2" data-rsv>Reserve</button></div>`:`<div class="act"><button class="cta" data-rsv>Reserve a seat</button></div>`}`}},
+ press:{list:PRESS,size:'small',photo:()=>null,body:p=>`<span class="tag">${p.pub}${p.date?` · ${p.date}`:''}</span><h3>${esc(p.en)}</h3><div class="act">${ext(p.url,'Read the article','cta')}</div>`},
+ visit:{list:VISIT,size:'small',photo:()=>null,body:v=>v.body()},
+ rsv:{list:[{}],size:'small',photo:()=>null,body:rsvBody}
+};
+
+const main=document.getElementById('main');
+const card=(g,i,inner,extra='')=>`<article class="card rv ${extra}" tabindex="0" role="button" aria-haspopup="dialog" data-g="${g}" data-i="${i}">${inner}</article>`;
+
+function home(){
+ return `<div class="view">
+ <section class="hero wrap" id="top" aria-label="Welcome">
+  <div class="stage" id="stage">
+   <img src="img/hero-2.webp" alt="Nigiri prepared at the NoriFish sushi counter" fetchpriority="high" width="2000" height="1125">
+   <video id="vid" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+   <div class="txt"><h1>NoriFish</h1><p>Omakase style sushi and tapas style dining, married with modern flavors. Our fish is flown in from Toyosu Fish Market, Japan.</p>
+   <div class="btns"><button class="cta" data-rsv>Reserve a seat</button><a class="ghost" href="#omakase">Explore omakase</a></div></div>
+  </div>
+  <div class="facts">
+   <div class="fact"><b id="today">Tue–Sat 5–10 PM</b><span id="today2">Sandy Springs & Buckhead</span></div>
+   <a class="fact" href="#locations"><b>3 locations</b>Sandy Springs · Buckhead · Ponce City Market</a>
+   <a class="fact" href="${SS_TELH}"><b>Call us</b>${SS_TEL}</a>
+  </div>
+ </section>
+
+ <section class="sec wrap" id="omakase" aria-labelledby="oh">
+  <div class="head"><p class="kick">Omakase experiences</p><h2 id="oh">Leave it to the chef.</h2></div>
+  <div class="grid oma">${OMA.map((o,i)=>card('omakase',i,`<div class="ph"><img src="${im(o.img)}" alt="${esc(o.alt)}" loading="lazy" width="800" height="800"></div><div class="cb"><span class="tag">${o.tag}</span><h3>${o.en}</h3><p class="sum">${esc(o.sum)}</p><span class="price">$${o.price}</span></div><div class="more">${esc(o.desc)} ${esc(o.note)}</div>`)).join('')}</div>
+ </section>
+
+ <section class="sec wrap" id="menu" aria-labelledby="mh">
+  <div class="head"><p class="kick">Menu</p><h2 id="mh">Nigiri, izakaya plates and signatures.</h2></div>
+  <div class="grid">${MENU.map((m,i)=>card('menu',i,`<div class="ph"><img src="${im(m.img)}" alt="${esc(m.alt)}" loading="lazy" width="800" height="800"></div><div class="cb"><span class="tag">${m.tag}</span><h3>${m.en}</h3><p class="sum">${esc(m.sum)}</p></div><div class="more">${m.it?m.it.map(x=>x[0]+' '+x[2]).join(', '):''}</div>`)).join('')}</div>
+ </section>
+
+ <section class="sec wrap" id="about" aria-labelledby="ah">
+  <div class="about rv"><div><p class="kick">About NoriFish</p><h2 id="ah">Tradition, with modern flavor.</h2>
+  <p>NoriFish marries the tradition of omakase style sushi and tapas style dining with modern flavors.</p>
+  <p style="color:var(--mute);font-size:16px">Our fish is flown in from Toyosu Fish Market, Japan. We recommend making a reservation ahead of time.</p>
+  <div class="btns" style="margin-top:20px"><button class="cta" data-rsv>Reserve</button><a class="btn2" href="#menu-ss">Full menu</a></div></div>
+  <div class="ph"><img src="img/hero-1.webp" alt="A NoriFish chef preparing sushi" loading="lazy" width="1652" height="929"></div></div>
+ </section>
+
+ <section class="sec wrap" id="gallery" aria-labelledby="gh">
+  <div class="head"><p class="kick">From the kitchen</p><h2 id="gh">Made to be looked at, too.</h2></div>
+  <div class="gal">${GAL.map((g,i)=>card('gal',i,`<div class="ph"><img src="${im(g.k)}" alt="${esc(g.alt)}" loading="lazy" width="800" height="800"></div><span class="cap">${g.en}</span>`)).join('')}</div>
+ </section>
+
+ <section class="sec wrap" id="locations" aria-labelledby="lh">
+  <div class="head"><p class="kick">Locations</p><h2 id="lh">Three ways to visit.</h2></div>
+  <div class="mini trio">${LOC.map((l,i)=>card('loc',i,`<span class="ic">${I.pin}</span><h3>${l.en}</h3><p class="sum">${esc(l.sum)}</p><div class="more">${l.addr.join(', ')}</div>`)).join('')}</div>
+ </section>
+
+ <section class="sec wrap" id="visit" aria-labelledby="vh">
+  <div class="head"><p class="kick">Plan your visit</p><h2 id="vh">Hours, reservations &amp; more.</h2></div>
+  <div class="mini">${VISIT.map((v,i)=>card('visit',i,`<span class="ic">${I[v.ic]}</span><h3>${v.en}</h3><p class="sum">${esc(v.sum)}</p>`)).join('')}</div>
+ </section>
+
+ <section class="sec wrap" id="press" aria-labelledby="ph">
+  <div class="head"><p class="kick">Press</p><h2 id="ph">In the news.</h2></div>
+  <div class="mini press">${PRESS.map((p,i)=>card('press',i,`<span class="tag">${p.pub}</span><h3>${esc(p.en)}</h3>`)).join('')}</div>
+ </section>
+ ${band()}</div>`;
+}
+const band=()=>`<section class="band" id="gift" aria-labelledby="gfh"><div class="wrap"><div><h2 id="gfh">The perfect holiday present.</h2><p>NoriFish gift cards – for Sandy Springs and Buckhead.</p></div><div class="btns">${ext(GIFT_SS,'Sandy Springs gift cards','cta')}${ext(GIFT_BH,'Buckhead gift cards','ghost')}</div></div></section>
+<footer><div class="wrap">
+ <div><b>Sandy Springs</b>1115 Springwood Connector #2000<br>Sandy Springs, GA 30328<a href="${SS_TELH}">${SS_TEL}</a></div>
+ <div><b>Buckhead</b>2277 Peachtree St NE Ste A<br>Atlanta, GA 30309<a href="${BH_TELH}">${BH_TEL}</a></div>
+ <div><b>Roll Bar</b>Ponce City Market<br>675 Ponce De Leon Ave NE N151<br>Atlanta, GA 30308</div>
+ <div><b>NoriFish</b><a href="mailto:${MAIL}">${MAIL}</a><a href="${IG}" target="_blank" rel="noopener">Instagram ↗</a><a href="${JOBS}" target="_blank" rel="noopener">Jobs ↗</a><a href="${PARTY}" target="_blank" rel="noopener">Private parties ↗</a><a href="${ACCESS}" target="_blank" rel="noopener">Accessibility ↗</a></div>
+ <div class="copy"><span>© 2026 NoriFish. All rights reserved.</span><span><a href="#device-preview">Device preview</a> · Renewal preview by Silver Fox Production ATL, Inc.</span></div>
+</div></footer>`;
+
+function menuPage(){
+ const ssCats=[['Nigiri',NIGIRI],['Specialties',SS_SPEC],['Signatures',SS_SIG]],bhCats=[['Nigiri',NIGIRI],['Izakaya · Cold small plates',BH_COLD],['Izakaya · Hot small plates',BH_HOT],['Signature rolls',BH_ROLL],['NoriFish signatures',BH_SIG],['Grill & comfort',BH_GRILL]];
+ const omaList=bh=>list(OMA.filter(o=>bh||!o.bh).map(o=>[`${o.en} (${o.tag})`,o.desc,o.price]));
+ return `<div class="view"><article class="wrap">
+ <nav class="crumbs" aria-label="Breadcrumb"><a href="#top">Home</a><span>›</span><a href="#menu">Menu</a><span>›</span><span>Full menu</span></nav>
+ <header class="ptitle"><div><p class="kick">NoriFish</p><h1>Our menu</h1><p class="lead">Sandy Springs, Buckhead and our drinks list. Our fish is flown in from Toyosu Fish Market, Japan.</p>
+ <div class="btns" style="margin-top:18px"><button class="cta" data-rsv>Reserve</button><a class="btn2" href="#menu">Back to menu cards</a></div></div>
+ <div class="ph"><img src="img/hero-2.webp" alt="Nigiri at NoriFish" width="2000" height="1125"></div></header>
+ <div class="seg" role="tablist" aria-label="Menu sections"><button data-to="menu-ss">Sandy Springs</button><button data-to="menu-bh">Buckhead</button><button data-to="menu-drinks">Drinks</button></div>
+ <section class="msec" id="menu-ss" aria-labelledby="ssh"><h2 id="ssh">Sandy Springs</h2><h3 class="sub">Omakase experiences</h3>${omaList(0)}<p class="note">Optional sake pairing available.</p>
+ ${ssCats.map(([t,it])=>`<h3 class="sub">${t}</h3>${list(it)}`).join('')}<p class="note">* ${RAW}</p><div class="pdfs">${ext(PDF_SS,'Sandy Springs menu (PDF)')}${ext(RESY_SS,'Reserve Sandy Springs','cta')}</div></section>
+ <section class="msec" id="menu-bh" aria-labelledby="bhh"><h2 id="bhh">Buckhead</h2><h3 class="sub">Omakase experiences</h3>${omaList(1)}<p class="note">Omakase Lite is available on weekdays only. Optional sake pairing available.</p>
+ ${bhCats.map(([t,it])=>`<h3 class="sub">${t}</h3>${list(it)}`).join('')}<p class="note">* ${RAW}</p><div class="pdfs">${ext(PDF_BH,'Buckhead menu (PDF)')}${ext(RESY_BH,'Reserve Buckhead','cta')}</div></section>
+ <section class="msec" id="menu-drinks" aria-labelledby="dh"><h2 id="dh">Drinks</h2>${drinkList()}</section>
+ </article>${band()}</div>`;
+}
+
+/* header height → content offset */
+const hdr=document.getElementById('hdr');
+new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',hdr.querySelector('.bar').offsetHeight+'px')).observe(hdr);
+const burger=document.getElementById('burger');
+burger.onclick=()=>{const o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+document.getElementById('drop').addEventListener('click',()=>{hdr.classList.remove('open');burger.setAttribute('aria-expanded',false)});
+document.getElementById('rsv').onclick=()=>openG('rsv',0,null);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rsv]');if(b&&!ov.contains(b)){e.preventDefault();openG('rsv',0,null)}});
+
+/* router */
+let homeY=0,cur='';
+const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ if(h==='device-preview'){openPV();return}
+ closePV();
+ const key=h.startsWith('menu-')?'menu':'home';
+ if(ov.classList.contains('show'))shut(true);
+ if(key!==cur){
+  if(cur==='home')homeY=scrollY;
+  main.innerHTML=key==='home'?home():menuPage();
+  document.title=key==='menu'?'Menu – NoriFish Sandy Springs & Buckhead':'NoriFish – Omakase Sushi in Sandy Springs & Buckhead, Atlanta';
+  const from=cur;cur=key;bind();
+  if(!h&&from){scrollTo(0,homeY);return}
+  if(key==='menu'){scrollTo(0,0);requestAnimationFrame(()=>{const el=document.getElementById(h);if(el&&h!=='menu-ss')el.scrollIntoView();mark(h)});return}
+ }
+ const el=h&&document.getElementById(h);
+ if(el)requestAnimationFrame(()=>{el.scrollIntoView({behavior:smooth()});mark(h)});
+ else if(!h||h==='top')scrollTo({top:0,behavior:smooth()});
+}
+const mark=id=>document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.to===id));
+addEventListener('hashchange',route);
+
+function bind(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ main.querySelectorAll('.rv').forEach((el,k)=>{el.style.transitionDelay=(k%3)*60+'ms';io.observe(el)});
+ main.querySelectorAll('.card[data-g]').forEach(el=>{
+  el.addEventListener('click',()=>openG(el.dataset.g,+el.dataset.i,el));
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openG(el.dataset.g,+el.dataset.i,el)}});
+ });
+ main.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.to);document.getElementById(b.dataset.to).scrollIntoView({behavior:smooth()});mark(b.dataset.to)});
+ const secs=[...main.querySelectorAll('.msec')];
+ if(secs.length){const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)mark(e.target.id)}),{rootMargin:'-30% 0px -60% 0px'});secs.forEach(s=>so.observe(s))}
+ /* film loop in hero – only when motion is welcome and data is not constrained */
+ const v=document.getElementById('vid');
+ if(v&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(navigator.connection&&navigator.connection.saveData)){
+  v.src='img/video.mp4';v.onerror=()=>{if(!v.dataset.fb){v.dataset.fb=1;v.src=SRC['video.mp4']}};
+  v.addEventListener('playing',()=>v.classList.add('on'),{once:true});v.play().catch(()=>{});
+ }
+ const t=document.getElementById('today');
+ if(t){try{const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));const d=now.getDay(),m=now.getHours()*60+now.getMinutes(),openDay=d>=2&&d<=6;
+  if(openDay&&m>=17*60&&m<22*60){t.textContent='Open now';document.getElementById('today2').textContent='Until 10 PM tonight'}
+  else if(openDay&&m<17*60){t.textContent='Opens at 5 PM';document.getElementById('today2').textContent='Tonight until 10 PM'}
+ }catch(e){}}
+}
+
+/* card overlay */
+const ov=document.getElementById('ov'),bd=document.getElementById('bd'),box=document.getElementById('box'),sheet=document.getElementById('sheet'),slot=document.getElementById('slot'),cnt=document.getElementById('cnt'),pb=document.getElementById('prev'),nb=document.getElementById('next');
+let group='',idx=0,els=[],busy=false,lastFocus=null;
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fill(){
+ const def=G[group],item=def.list[idx],ph=def.photo(item);
+ box.className='box '+def.size;sheet.classList.toggle('nophoto',!ph);
+ /* × always sits on the photo's top-right corner (or the card's, when there is no photo) */
+ slot.innerHTML=(ph?`<div class="ph"><span class="grab"></span><img src="${ph[0]}" alt="${esc(ph[1])}">${xbtn}</div>`:`<span class="grab"></span>${xbtn}`)+`<div class="sbody">${def.body(item)}</div>`;
+ const n=def.list.length;cnt.textContent=n>1?`${idx+1} / ${n}`:'';
+ pb.hidden=nb.hidden=n<2;pb.disabled=idx===0;nb.disabled=idx===n-1;
+}
+const rectOf=el=>el.getBoundingClientRect();
+function openG(g,i,el){
+ if(busy)return;group=g;idx=i;els=el?[...main.querySelectorAll(`.card[data-g="${g}"]`)]:[];lastFocus=el||document.activeElement;
+ document.documentElement.classList.add('lock');fill();ov.classList.add('show');
+ requestAnimationFrame(()=>ov.classList.add('in'));
+ const to=rectOf(sheet);
+ if(el)el.classList.add('ghosted');
+ if(reduce()){}
+ else if(el){busy=true;const fr=rectOf(el);sheet.style.transition='none';sheet.style.transform=`translate(${fr.left-to.left}px,${fr.top-to.top}px) scale(${fr.width/to.width},${fr.height/to.height})`;sheet.style.opacity='.6';sheet.getBoundingClientRect();
+  sheet.style.transition='transform 420ms var(--ease),opacity 250ms ease';sheet.style.transform='';sheet.style.opacity='';setTimeout(()=>busy=false,420)}
+ else{busy=true;sheet.style.transition='none';sheet.style.transform='translateY(24px) scale(.96)';sheet.style.opacity='0';sheet.getBoundingClientRect();sheet.style.transition='transform .4s var(--ease),opacity .3s';sheet.style.transform='';sheet.style.opacity='';setTimeout(()=>busy=false,400)}
+ sheet.querySelector('[data-x]').focus({preventScroll:true});
+}
+function shut(instant){
+ if(!ov.classList.contains('show'))return;
+ const el=els[idx],r=el&&rectOf(el),to=rectOf(sheet);
+ ov.classList.remove('in');
+ const end=()=>{ov.classList.remove('show');sheet.style.cssText='';els.forEach(c=>c.classList.remove('ghosted'));document.documentElement.classList.remove('lock');busy=false;if(!instant&&lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})};
+ if(instant||reduce()){end();return}
+ busy=true;
+ const vis=r&&r.bottom>0&&r.top<innerHeight;
+ if(vis){sheet.style.transition='transform .38s var(--ease),opacity .3s ease .08s';sheet.style.transform=`translate(${r.left-to.left}px,${r.top-to.top}px) scale(${r.width/to.width},${r.height/to.height})`;sheet.style.opacity='0'}
+ else{sheet.style.transition='transform .3s var(--ease),opacity .3s';sheet.style.transform+=' scale(.94)';sheet.style.opacity='0'}
+ setTimeout(end,380);
+}
+function go(d){
+ const n=idx+d,len=G[group].list.length;if(busy||n<0||n>=len){bounce(d);return}
+ busy=true;if(els[idx])els[idx].classList.remove('ghosted');
+ const out=reduce()?0:200;
+ sheet.style.transition=`transform ${out}ms ease-in,opacity ${out}ms ease-in`;sheet.style.transform=`translateX(${-d*60}px)`;sheet.style.opacity='0';
+ setTimeout(()=>{idx=n;fill();if(els[idx]){els[idx].classList.add('ghosted');lastFocus=els[idx]}
+  sheet.style.transition='none';sheet.style.transform=`translateX(${d*60}px)`;sheet.getBoundingClientRect();
+  sheet.style.transition='transform .34s var(--ease),opacity .3s ease';sheet.style.transform='';sheet.style.opacity='';
+  setTimeout(()=>busy=false,out?300:0)},out);
+}
+function bounce(d){if(busy||reduce())return;sheet.style.transition='transform .18s ease';sheet.style.transform=`translateX(${-d*14}px)`;setTimeout(()=>{sheet.style.transform=''},180)}
+pb.onclick=()=>go(-1);nb.onclick=()=>go(1);
+bd.addEventListener('click',()=>shut());
+ov.addEventListener('click',e=>{if(e.target===ov||e.target===box)shut()});
+ov.addEventListener('click',e=>{
+ if(e.target.closest('[data-x]')){shut();return}
+ if(e.target.closest('[data-rsv]')){e.preventDefault();shut(true);openG('rsv',0,null);return}
+ const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();const h=a.getAttribute('href');shut(true);if(location.hash===h)route();else location.hash=h}
+});
+addEventListener('keydown',e=>{
+ if(!ov.classList.contains('show'))return;
+ if(e.key==='Escape')shut();else if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);
+ else if(e.key==='Tab'){const f=[...ov.querySelectorAll('button:not([disabled]):not([hidden]),a[href]')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+/* gestures: sideways = next/previous card, downward = close (only when the text is scrolled to its top) */
+let gg=null;
+function gs(x,y,t){if(busy)return;const b=sheet.querySelector('.sbody');gg={x0:x,y0:y,ax:'',onBody:!!(b&&b.contains(t)),st:b?b.scrollTop:0,t0:Date.now()}}
+function gm(x,y,ev){
+ if(!gg)return;const dx=x-gg.x0,dy=y-gg.y0;
+ if(!gg.ax){if(Math.hypot(dx,dy)<8)return;gg.ax=Math.abs(dx)>Math.abs(dy)?'x':(dy>0&&(!gg.onBody||gg.st<=0)?'y':'scroll');}
+ if(gg.ax==='scroll')return;
+ if(ev.cancelable)ev.preventDefault();
+ sheet.style.transition='none';
+ const len=G[group].list.length;
+ if(gg.ax==='x'){const edge=len<2||(dx>0&&idx===0)||(dx<0&&idx===len-1);sheet.style.transform=`translateX(${edge?dx*.25:dx}px)`;sheet.style.opacity=String(1-Math.min(Math.abs(dx)/600,.4))}
+ else{const d=Math.max(0,dy);sheet.style.transform=`translateY(${d}px) scale(${1-Math.min(d/2000,.06)})`;bd.style.opacity=String(1-Math.min(d/500,.7))}
+ gg.dx=dx;gg.dy=dy;
+}
+function ge(){
+ if(!gg)return;const s=gg;gg=null;if(!s.ax||s.ax==='scroll')return;
+ const v=(s.ax==='x'?Math.abs(s.dx):s.dy)/Math.max(1,Date.now()-s.t0);
+ if(s.ax==='x'){const d=s.dx<0?1:-1,n=idx+d;if((Math.abs(s.dx)>70||v>.5)&&n>=0&&n<G[group].list.length){sheet.style.transform='';sheet.style.opacity='';go(d)}else{sheet.style.transition='transform .3s var(--ease),opacity .3s';sheet.style.transform='';sheet.style.opacity=''}}
+ else{bd.style.opacity='';if(s.dy>110||v>.6)shut();else{sheet.style.transition='transform .3s var(--ease)';sheet.style.transform=''}}
+}
+sheet.addEventListener('touchstart',e=>{const t=e.touches[0];gs(t.clientX,t.clientY,e.target)},{passive:true});
+sheet.addEventListener('touchmove',e=>{const t=e.touches[0];gm(t.clientX,t.clientY,e)},{passive:false});
+sheet.addEventListener('touchend',ge);sheet.addEventListener('touchcancel',ge);
+sheet.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button||e.target.closest('a,button'))return;gs(e.clientX,e.clientY,e.target);
+ const mv=ev=>gm(ev.clientX,ev.clientY,ev),up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);ge()};addEventListener('pointermove',mv);addEventListener('pointerup',up)});
+ov.addEventListener('touchmove',e=>{if(!sheet.contains(e.target)&&e.cancelable)e.preventDefault()},{passive:false});
+
+/* device preview */
+const pv=document.getElementById('pv'),pvf=document.getElementById('pvf');
+function openPV(){pv.classList.add('show');document.documentElement.classList.add('lock');if(!pvf.src)pvf.src='index.html#top'}
+function closePV(){if(pv.classList.contains('show')){pv.classList.remove('show');document.documentElement.classList.remove('lock')}}
+pv.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{pv.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('on',x===b));pvf.style.width=b.dataset.w+'px'});
+document.getElementById('pvx').onclick=()=>{location.hash='top'};
+if(window.name==='pvframe')new MutationObserver(()=>document.querySelectorAll('a[href="#device-preview"]').forEach(a=>a.remove())).observe(main,{childList:true});
+
+route();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# name  optimized-url  original-url  (downloaded into img/ by .github/workflows/fetch-assets.yml)
+logo.png https://static.spotapps.co/web/norifishsushi--com/custom/logo.png https://static.spotapps.co/web/norifishsushi--com/custom/logo.png
+hero-1.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_80,c_limit,w_1920/http://static.spotapps.co/spots/71/47cbd2214c4480be6612e2a871635d/:original https://static.spotapps.co/spots/71/47cbd2214c4480be6612e2a871635d/:original
+hero-2.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_80,c_limit,w_1920/http://static.spotapps.co/spots/1a/e3e218419d41c6883515f5d13a9453/:original https://static.spotapps.co/spots/1a/e3e218419d41c6883515f5d13a9453/:original
+giftcard.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_80/http://static.spotapps.co/spots/b6/736b5a612b45d0b51e1d3b3ca06440/:original https://static.spotapps.co/spots/b6/736b5a612b45d0b51e1d3b3ca06440/:original
+g-interior.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/92/2fa3ee00b9456b89aea6226ad63355/full https://static.spotapps.co/spots/92/2fa3ee00b9456b89aea6226ad63355/full
+g-closeup.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/1d/5209a8d06748b18c1b2756f2ad99d1/full https://static.spotapps.co/spots/1d/5209a8d06748b18c1b2756f2ad99d1/full
+g-nigiri.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/b0/72c8c2ef8743c1a6db3513b7aa2ce4/full https://static.spotapps.co/spots/b0/72c8c2ef8743c1a6db3513b7aa2ce4/full
+g-sign.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/60/a27c2f2b994906a2176807d08a9a13/full https://static.spotapps.co/spots/60/a27c2f2b994906a2176807d08a9a13/full
+g-sushi.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/1f/0ae386966141c4a899cdd31b5f3df2/full https://static.spotapps.co/spots/1f/0ae386966141c4a899cdd31b5f3df2/full
+g-bar.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/f8/5d9ce3eb8f4f8882b2fe3929e6fea4/full https://static.spotapps.co/spots/f8/5d9ce3eb8f4f8882b2fe3929e6fea4/full
+g-quail.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/f6/51f7c7619f4905b1c5903f4fe015c1/full https://static.spotapps.co/spots/f6/51f7c7619f4905b1c5903f4fe015c1/full
+g-belly.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/00/cc04ab123f40129457f7c540fb4d71/full https://static.spotapps.co/spots/00/cc04ab123f40129457f7c540fb4d71/full
+g-ceviche.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/22/640f1742094cb480eb0f1a342932dc/full https://static.spotapps.co/spots/22/640f1742094cb480eb0f1a342932dc/full
+g-duo.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/bd/82d5c4598940ef809aaf9ccc90b187/full https://static.spotapps.co/spots/bd/82d5c4598940ef809aaf9ccc90b187/full
+g-chutoro.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/da/64dac87c784af9bd6d8d7ad83e55e3/full https://static.spotapps.co/spots/da/64dac87c784af9bd6d8d7ad83e55e3/full
+g-variety.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/29/ec9387d7c347eeba81e5331f8ea194/full https://static.spotapps.co/spots/29/ec9387d7c347eeba81e5331f8ea194/full
+g-omakase.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/ac/81508d3d5444b9a874c9441acf305b/full https://static.spotapps.co/spots/ac/81508d3d5444b9a874c9441acf305b/full
+g-oysters.webp https://cdn.spotapps.co/spothopper/image/fetch/f_webp,q_82/http://static.spotapps.co/spots/85/9a7c32aef1497da54cbc83ab9e07ce/full https://static.spotapps.co/spots/85/9a7c32aef1497da54cbc83ab9e07ce/full
+video.mp4 https://static.spotapps.co/website_videos/NoriFish_Vimeo720p30.m4v https://static.spotapps.co/website_videos/NoriFish_Vimeo720p30.m4v

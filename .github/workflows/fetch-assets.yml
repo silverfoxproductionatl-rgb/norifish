@@ -1,0 +1,26 @@
+name: Fetch site images
+on:
+  push:
+    paths: ['assets.txt', '.github/workflows/fetch-assets.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images and video from the current site
+        run: |
+          mkdir -p img
+          grep -v '^#' assets.txt | while read -r name opt orig; do
+            [ -z "$name" ] && continue
+            curl -fsSL --retry 3 -o "img/$name" "$opt" || curl -fsSL --retry 3 -o "img/$name" "$orig" || echo "FAILED $name"
+          done
+          ls -la img
+      - name: Commit
+        run: |
+          git config user.name "Silver Fox Production ATL"
+          git config user.email "hiro@silverfoxpro.com"
+          git add img
+          git diff --cached --quiet || { git commit -m "Add images from norifishsushi.com"; git push; }
